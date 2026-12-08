@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judy Al Imam</title>
+<meta name="claude:search" content="Personal portfolio website of an AI and machine learning student, with a dark futuristic neural-network design. Visitors browse filterable projects with results, a skills map, research, awards and certifications, and can ask a built-in assistant questions about her work. The hero shows a slowly turning globe of connected glowing points around a circular portrait. A developer portfolio or personal homepage with a chatbot.">
+<meta name="description" content="Judy Al Imam: AI and machine learning portfolio. Deep learning, computer vision, data science and trustworthy ML projects.">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g' cx='.3' cy='.3'%3E%3Cstop offset='0' stop-color='%237fe3f0'/%3E%3Cstop offset='.6' stop-color='%238C6B90'/%3E%3Cstop offset='1' stop-color='%232D1F3A'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3C/svg%3E">
+<meta property="og:title" content="Judy Al Imam: AI & Machine Learning">
+<meta property="og:description" content="Portfolio of Judy Al Imam: deep learning, computer vision, data science and trustworthy ML projects.">
+<meta property="og:url" content="https://judyalimam.github.io/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident and technical: a futuristic AI portfolio, dark, luminous, precise
+   IDEA a neural network: Judy is the output node; signals travel from data to results across the page
+   PICTURE a live network of glowing nodes and pulsing edges in the hero, converging on her portrait
+   COLOUR near-black plum ground, lilac and mauve light, one cool cyan signal colour for what matters
+   TYPE Space Grotesk display + Inter text
+   LAYOUT laptop: text left, portrait node right over the full-bleed network; phone: portrait, name, text, buttons */
+:root{color-scheme:dark;--bg:#0b0812;--bg2:#120d1b;--card:#171022;--line:#2c2138;--ink:#f3eef6;--soft:#b6a8bf;--dim:#8d7f97;
+--lilac:#C9B1C8;--mauve:#8C6B90;--plum:#2D1F3A;--sig:#7fe3f0;--glow:0 0 0 1px #c9b1c833,0 10px 40px -10px #8c6b9080}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+a{color:var(--lilac)}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+section{padding-block:clamp(56px,8vw,112px);position:relative}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 56px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.sh h2{font-size:clamp(34px,4.6vw,52px)}
+.sh h2 span{display:block;font:600 15px/1.4 Inter,sans-serif;letter-spacing:0;color:var(--sig);margin-bottom:10px}
+.sh p{margin:0;color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;white-space:nowrap;cursor:pointer;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.pri{background:linear-gradient(135deg,#e2d0e1,#b79bb8);color:#1a1022;box-shadow:0 8px 30px -8px #c9b1c880}
+.btn.sec{background:#ffffff0a;border-color:#ffffff26;color:var(--ink)}
+.btn.sec:hover{border-color:var(--lilac)}
+.btn.sig{background:#7fe3f014;border-color:#7fe3f066;color:var(--sig)}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+svg.i{width:18px;height:18px;flex:none}
+nav{position:fixed;inset:0 0 auto;z-index:40;transition:background .2s,border-color .2s;border-bottom:1px solid transparent}
+nav.on{background:#0b0812d9;backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 26px;min-height:66px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px "Space Grotesk",sans-serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:9px;background:radial-gradient(circle at 30% 30%,#7fe3f0,#8C6B90 60%,#2D1F3A);box-shadow:0 0 18px #7fe3f055}
+nav a.l{color:var(--soft);text-decoration:none;font-size:15px;padding:8px 0}
+nav a.l:hover{color:var(--ink)}
+.hero{position:relative;padding-block:128px 72px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 60% 70% at 85% 40%,#2c1c3dcc,transparent 70%),radial-gradient(ellipse 40% 50% at 5% 100%,#7fe3f012,transparent 70%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#c9b1c81f 1px,transparent 1.2px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse 80% 80% at 60% 45%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 80% 80% at 60% 45%,#000 30%,transparent 80%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px 48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;border:1px solid #7fe3f040;background:#7fe3f00d;color:var(--sig);font-size:14px;font-weight:500}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 0 #7fe3f0;animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px #7fe3f000}100%{box-shadow:0 0 0 0 #7fe3f000}}
+.hero h1{font-size:clamp(48px,6.6vw,84px);font-weight:700;margin:22px 0 12px;background:linear-gradient(100deg,#fff 35%,#d9c4d8 65%,#a888a9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:600 clamp(19px,2.1vw,23px)/1.35 "Space Grotesk",sans-serif;color:var(--lilac);margin:0 0 18px}
+.role em{font-style:normal;color:var(--sig)}
+.lede{font-size:17px;color:#d4c8db;max-width:56ch;margin:0 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#ffffff08;color:var(--soft)}
+.soc a:hover{color:var(--ink);border-color:var(--lilac)}
+.nn{position:relative;height:clamp(380px,40vw,500px)}
+.nn canvas{position:absolute;inset:0;width:100%;height:100%}
+.out{position:absolute;left:50%;top:50%;width:var(--d);height:var(--d);--d:clamp(140px,13vw,176px);transform:translate(-50%,-50%);border-radius:50%;padding:5px;background:conic-gradient(from 200deg,#7fe3f0,#c9b1c8,#8c6b90,#7fe3f0);box-shadow:0 0 50px -6px #7fe3f066,0 0 0 10px #7fe3f00f}
+.out img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 30%;border:3px solid var(--bg)}
+.out .tag{position:absolute;left:50%;top:calc(100% + 16px);transform:translateX(-50%);white-space:nowrap;font-size:13px;color:var(--soft);text-align:center;line-height:1.3}
+.out .tag{text-shadow:0 2px 10px #0b0812}.out .tag b{display:block;font:600 15px "Space Grotesk",sans-serif;color:var(--ink)}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:9px 13px;border-radius:14px;background:#140e1ee6;border:1px solid var(--line);backdrop-filter:blur(8px);font-size:13px;box-shadow:0 12px 30px -12px #000;white-space:nowrap}
+.chip strong{font:700 18px "Space Grotesk",sans-serif;color:var(--sig)}
+.chip span{color:var(--soft);line-height:1.25}
+.chip.a{left:18%;top:2%}.chip.b{left:30%;bottom:0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,#171022,#110c19);overflow:hidden}
+.stats div{padding:22px 24px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font:700 clamp(26px,3vw,34px)/1.1 "Space Grotesk",sans-serif;color:var(--ink)}
+.stats span{color:var(--soft);font-size:14px}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.about p{margin:0 0 16px;color:#d4c8db;font-size:17px;max-width:62ch}
+.facts{display:grid;gap:0;border-top:1px solid var(--line);margin:0}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts dt{color:var(--dim)}.facts dd{margin:0}
+.skw{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px 48px;align-items:stretch}
+.map{position:relative;min-height:480px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at 50% 40%,#1d1429,#0e0a15 70%);overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map text{font:500 13px Inter,sans-serif;fill:#d9cfe0;paint-order:stroke;stroke:#0e0a15;stroke-width:4px;pointer-events:none}
+.map text.g{font:700 14px "Space Grotesk",sans-serif;fill:#fff}
+.map .n{cursor:pointer;transition:opacity .2s}
+.map.focus .n:not(.hot),.map.focus .e:not(.hot){opacity:.15}
+.legend{display:grid;gap:12px;align-content:start}
+.lg{display:grid;grid-template-columns:14px minmax(0,1fr);gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card);cursor:pointer;text-align:left;width:100%}
+.lg:hover,.lg.on{border-color:#c9b1c870}
+.lg i{width:12px;height:12px;border-radius:50%;margin-top:5px}
+.lg b{font:600 16px "Space Grotesk",sans-serif;display:block}
+.lg span{color:var(--soft);font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.f{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#ffffff06;color:var(--soft);cursor:pointer;font-size:14px;font-weight:500}
+.f[aria-pressed=true]{background:#c9b1c81f;border-color:#c9b1c880;color:var(--ink)}
+.f small{opacity:.7;margin-left:6px}
+.search{margin-left:auto;position:relative}
+.search input{min-height:42px;width:min(260px,100%);padding:0 14px 0 38px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;color:var(--ink);font:16px Inter,sans-serif}
+.search svg{position:absolute;left:13px;top:12px;color:var(--dim)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;background:var(--card);overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
+.pc:hover{transform:translateY(-3px);border-color:#c9b1c866;box-shadow:var(--glow)}
+.pc.wide{grid-column:span 2}
+.ph{position:relative;height:190px;overflow:hidden;background:radial-gradient(circle at 20% 20%,#3a2748,#160f20 70%)}
+.pc.wide .ph{height:230px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.ph .m{position:absolute;left:22px;bottom:18px}
+.ph .m b{display:block;font:700 clamp(44px,5vw,58px)/1 "Space Grotesk",sans-serif;color:#fff;text-shadow:0 0 30px #7fe3f055}
+.ph .m span{color:var(--lilac);font-size:14px}
+.ph canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.pb{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.cat{font-size:13px;color:var(--sig);font-weight:600}
+.pb h3{font-size:22px;margin:6px 0 8px}
+.pb p{margin:0 0 14px;color:var(--soft);font-size:15px}
+.aw{font-size:14px;color:var(--lilac)!important;display:flex;gap:8px;align-items:flex-start}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0;list-style:none}
+.tags li{font-size:13px;padding:3px 10px;border-radius:999px;background:#ffffff0d;border:1px solid #ffffff14;color:#ddd2e3}
+.pl{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto;font-weight:600;font-size:15px}
+.pl a{text-decoration:none;padding:6px 0}
+.pl a:hover{color:#fff}
+.empty{grid-column:1/-1;padding:40px;text-align:center;color:var(--soft);border:1px dashed var(--line);border-radius:22px}
+.also{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.also a{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink);background:#ffffff05}
+.also a:hover{border-color:#c9b1c866}
+.also b{font-weight:600}.also span{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--sig),var(--mauve),transparent)}
+.tl li{position:relative;padding:0 0 26px 36px}
+.tl li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--lilac);box-shadow:0 0 12px #c9b1c866}
+.tl b{display:block;font:600 17px/1.35 "Space Grotesk",sans-serif}
+.tl span{color:var(--soft);font-size:15px}
+.tl em{font-style:normal;color:var(--sig);font-size:13px;font-weight:600;display:block;margin-bottom:2px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 48px}
+.two h3,.three h3{font-size:clamp(30px,3.6vw,40px);margin-bottom:28px}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cg div{padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.cg b{display:block;font-weight:600;line-height:1.35}
+.cg div{display:flex;flex-direction:column;gap:4px}
+.cg em{font-style:normal;font-size:12px;font-weight:600;color:var(--sig)}
+.cg span{color:var(--soft);font-size:14px}
+.cg a{margin-top:auto;padding-top:8px;font-size:14px;font-weight:600;text-decoration:none}
+.cta{border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,56px);background:radial-gradient(circle at 90% 10%,#7fe3f01f,transparent 40%),radial-gradient(circle at 0% 100%,#8c6b9055,transparent 50%),var(--card);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+.cta h2{font-size:clamp(32px,4.4vw,50px)}
+.cta p{color:var(--soft);margin:14px 0 22px;max-width:52ch}
+.cl{display:grid;gap:8px}
+.cl a{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#ffffff06;overflow-wrap:anywhere}
+.cl a:hover{border-color:var(--lilac)}
+footer{padding:28px 0 96px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+.fab{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;min-height:54px;padding:0 20px 0 8px;border-radius:999px;border:1px solid #7fe3f066;background:#140e1ef2;color:var(--ink);font-weight:600;cursor:pointer;box-shadow:0 12px 40px -8px #7fe3f040,0 0 0 6px #7fe3f00d}
+.fab .av,.ch .av{width:40px;height:40px;border-radius:50%;background:url(assets/judy.webp) center 25%/cover;box-shadow:0 0 0 2px var(--sig);flex:none}
+.fab[aria-expanded=true]{display:none}
+.chat{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:61;width:min(400px,calc(100vw - 32px));height:min(620px,calc(100svh - 32px));display:none;flex-direction:column;border:1px solid #c9b1c84d;border-radius:24px;background:#100b18f7;backdrop-filter:blur(16px);box-shadow:0 30px 80px -10px #000,0 0 60px -20px #7fe3f055;overflow:hidden}
+.chat.open{display:flex}
+.ch{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;border-bottom:1px solid var(--line)}
+.ch b{display:block;font:600 16px "Space Grotesk",sans-serif}
+.ch span{font-size:13px;color:var(--sig)}
+.ch button{margin-left:auto;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;display:grid;place-items:center}
+.msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.mg{max-width:88%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.5;white-space:pre-line}
+.mg.bot{background:#1d1529;border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.mg.you{background:linear-gradient(135deg,#d9c4d8,#a888a9);color:#1a1022;border-bottom-right-radius:4px;align-self:flex-end}
+.mg a{color:var(--sig)}
+.typing{display:inline-flex;gap:4px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--lilac);animation:bl 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.25}}
+.sugg{display:flex;gap:8px;overflow-x:auto;padding:0 16px 12px;scrollbar-width:none}
+.sugg button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid #7fe3f040;background:#7fe3f00d;color:var(--sig);font-size:13px;cursor:pointer}
+.cf{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.cf input{flex:1;min-height:46px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:#ffffff08;color:var(--ink);font:16px Inter,sans-serif}
+.cf button{width:46px;height:46px;border-radius:14px;border:0;background:linear-gradient(135deg,#e2d0e1,#b79bb8);color:#1a1022;cursor:pointer;display:grid;place-items:center}
+.cnote{font-size:12px;color:var(--dim);text-align:center;padding:0 12px 10px;margin:0}
+@media(max-width:980px){.three{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid,.also,.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.skw{grid-template-columns:minmax(0,1fr)}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hgrid,.about,.two,.cta,.sh{grid-template-columns:minmax(0,1fr)}.nn{height:330px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}nav a.l{display:none}}
+@media(max-width:600px){.three,.pgrid,.also,.cg,.legend{grid-template-columns:minmax(0,1fr)}.pc.wide{grid-column:auto}.pc.wide .ph{height:190px}.search{margin-left:0;width:100%}.search input{width:100%}.map{min-height:400px}.hero{padding-top:84px}.nn{height:330px;order:-1}.out{--d:118px}.chip.a{left:0;top:0}.chip.b{left:6%;bottom:0}.chip{font-size:12px;padding:7px 10px}.chip strong{font-size:16px}.fab span{display:none}.fab{padding:0 7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill b,.typing i{animation:none}.pc,.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i>Judy Al Imam</a>
+    <a class="l" href="#about">About</a>
+    <a class="l" href="#skills">Skills</a>
+    <a class="l" href="#projects">Projects</a>
+    <a class="l" href="#research">Experience</a>
+    <a class="l" href="#contact">Contact</a>
+    <a class="btn sec" href="Judy_Al_Imam_CV.pdf" style="min-height:40px">CV</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <span class="pill"><b></b>Open to AI &amp; ML opportunities</span>
+      <h1>Judy Al Imam</h1>
+      <p class="role">AI &amp; Machine Learning<br><em>Trustworthy models for messy real-world data</em></p>
+      <p class="lede">Final-year Computer Science (AI) student at Effat University, Jeddah. I build machine learning systems end to end, from data analysis and modelling to evaluation and working prototypes, across deep learning, computer vision, NLP and data science.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#projects">See my work</a>
+        <button class="btn sig" type="button" data-open-chat><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>Ask my AI assistant</button>
+        <a class="btn sec" href="Judy_Al_Imam_CV.pdf">Download CV</a>
+      </div>
+      <div class="soc">
+        <a href="https://github.com/JudyAlimam" aria-label="GitHub"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.700-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/judyalimam" aria-label="LinkedIn"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg></a>
+        <a href="mailto:judy.f.alimam@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      </div>
+    </div>
+    <div class="nn" role="img" aria-label="A slowly turning sphere of connected glowing points around Judy's portrait">
+      <canvas id="net"></canvas>
+      <div class="out"><img src="assets/judy.webp" alt="Portrait of Judy Al Imam" width="570" height="762"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap" style="margin-top:-24px;position:relative;z-index:2">
+  <div class="stats">
+    <div><b>3.5 / 4.0</b><span>GPA, B.Sc. Computer Science (AI)</span></div>
+    <div><b>Dean's List</b><span>3.7 GPA, two semesters in a row</span></div>
+    <div><b>Finalist</b><span>StartSmart Innovation Competition</span></div>
+    <div><b>Best Project</b><span>23rd Learning &amp; Technology Intl. Conference</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="sh" style="display:block"><h2><span>About me</span>Models that hold up outside the notebook</h2></div>
+      <p>I'm a final-year Computer Science student concentrating in Artificial Intelligence at Effat University. My work runs from exploring raw data to shipping something people can use: deep learning forecasters, computer vision pipelines, classical ML benchmarks and full prototypes.</p>
+      <p>What ties it together is reliability. I stress-test models under class imbalance, label noise and data drift, add calibration and uncertainty estimates, and design outputs that say how far a prediction can be trusted.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Degree</dt><dd>B.Sc. Computer Science, concentration in AI, expected 2027</dd></div>
+      <div><dt>University</dt><dd>Effat University, College of Engineering</dd></div>
+      <div><dt>Focus</dt><dd>Deep learning, computer vision, NLP, data science, trustworthy ML</dd></div>
+      <div><dt>Based in</dt><dd>Jeddah, Saudi Arabia</dd></div>
+      <div><dt>Looking for</dt><dd>AI and machine learning internships and graduate roles</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="skills" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><h2><span>Skills</span>A map of what I work with</h2><p>Each cluster is one area of my toolkit. Hover or tap a group to light up its skills.</p></div>
+    <div class="skw">
+      <div class="map" id="map"><svg id="msvg" role="img" aria-label="Map of skills grouped into four clusters"></svg></div>
+      <div class="legend" id="legend"></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><h2><span>Projects</span>Selected work</h2><p>Deep learning, classical machine learning, computer vision and applied AI systems, strongest results first. Filter by area or search by tool.</p></div>
+    <div class="tools">
+      <div id="filters" role="toolbar" aria-label="Filter projects" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+      <label class="search"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search, e.g. PyTorch" aria-label="Search projects"></label>
+    </div>
+    <div class="pgrid" id="pgrid"></div>
+    <div class="also" id="also"></div>
+  </div>
+</section>
+
+<section id="research" style="padding-top:0">
+  <div class="wrap three">
+    <div id="experience"><h3>Experience</h3><ul class="tl" id="exp"></ul></div>
+    <div><h3>Research</h3><ul class="tl" id="papers"></ul></div>
+    <div><h3>Recognition</h3><ul class="tl" id="awards"></ul></div>
+  </div>
+</section>
+
+<section id="certs" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><h2><span>Certifications</span>Always learning</h2><p>Technical courses that back up my coursework in AI, data science, deployment and the web. Coursera certificates link to their public verification page.</p></div>
+    <div id="cfilters" role="toolbar" aria-label="Filter certifications" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px"></div>
+    <div class="cg" id="cg"></div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>Let's build something reliable</h2>
+        <p>I'm open to AI and machine learning internships and graduate roles. Email or LinkedIn is the quickest way to reach me, or ask my assistant anything first.</p>
+        <div class="ctas"><a class="btn pri" href="mailto:judy.f.alimam@gmail.com">Email me</a><a class="btn sec" href="Judy_Al_Imam_CV.pdf">Download CV</a></div>
+      </div>
+      <div class="cl">
+        <a href="mailto:judy.f.alimam@gmail.com"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>judy.f.alimam@gmail.com</a>
+        <a href="https://www.linkedin.com/in/judyalimam"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>linkedin.com/in/judyalimam</a>
+        <a href="https://github.com/JudyAlimam"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>github.com/JudyAlimam</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Judy Al Imam</span><span>Jeddah, Saudi Arabia</span></div></footer>
+
+<button class="fab" id="fab" type="button" aria-expanded="false" aria-controls="chat"><i class="av"></i><span>Ask about Judy</span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Chat with Judy's AI assistant">
+  <div class="ch"><i class="av"></i><div><b>Judy's AI assistant</b><span>Answers from her portfolio and CV</span></div>
+    <button type="button" id="close" aria-label="Close chat"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="sugg" id="sugg"></div>
+  <form class="cf" id="cf"><input id="ci" autocomplete="off" placeholder="Ask about projects, skills, awards…" aria-label="Your question"><button type="submit" aria-label="Send"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  <p class="cnote">Answers come only from Judy's portfolio. For anything else, email her.</p>
+</div>
+
+<script>
+{
+const GH='https://github.com/JudyAlimam/';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dpr=Math.min(window.devicePixelRatio||1,2);
+
+/* Projects in display order. To add one (for example the NLP project), add an entry here and an answer in KB below. */
+const projects=[
+ {cat:'ml',t:'Early Preeclampsia Risk Prediction',y:'2026',wide:1,
+  d:'Benchmarked 8 classifiers on 3 maternal-health datasets, then stress-tested them under class imbalance, label noise and feature drift, using SMOTE, feature selection, tuning and ensembles.',
+  aw:'Poster, 23rd Learning and Technology International Conference',metric:['0.951','AUC with Random Forest, 84.7% accuracy'],
+  tags:['scikit-learn','XGBoost','SMOTE','Robustness','Python'],links:[['Code and notebook',GH+'preeclampsia-risk-prediction']]},
+ {cat:'ml',t:'EEG-Based Epileptic Seizure Detection',y:'2026',
+  d:'Analysis of 178-feature EEG signals with feature engineering and class balancing. Written up as an IEEE-style paper.',
+  metric:['97.8%','accuracy, 98% seizure recall (SVM)'],tags:['Python','scikit-learn','SVM','Signals'],links:[['Code and paper',GH+'eeg-seizure-detection']]},
+ {cat:'dl',t:'LABEEB: Adaptive Tiny Deep Learning',y:'2026, in progress',
+  d:'Forecasts water output of a desalination plant on edge hardware. A small distilled LSTM hands off to a larger one only when MC Dropout uncertainty is high.',
+  metric:['2-tier','LSTM with uncertainty routing'],tags:['PyTorch','LSTM','Distillation','MC Dropout','Edge AI'],links:[['Code',GH+'LABEEB']]},
+ {cat:'dl',t:'BADIRA: Trustworthy AI for Pregnancy Risk',y:'Capstone, 2026 to present',wide:1,
+  d:'A self-adaptive ML framework that profiles each dataset on six dimensions to choose models, preprocessing and calibration, and reports Risk × Reliability × Time in a bilingual Arabic and English prototype.',
+  aw:'StartSmart Innovation Competition: first-stage winner and finalist',img:'assets/badira.webp',
+  tags:['Calibration','Explainable AI','React','TypeScript'],links:[['Live prototype','https://badira-ai.netlify.app'],['Code and report',GH+'Badira-AI']]},
+ {cat:'cv',t:'MoodCloset: Computer Vision Recommender',y:'2025',
+  d:'Fine-tuned MobileNetV2 to classify clothing, then combined K-Means colour extraction, skin-undertone detection and mood to recommend outfits.',
+  metric:['~87%','accuracy over 10 clothing classes'],tags:['TensorFlow','Keras','MobileNetV2','OpenCV'],links:[['Code, paper and demo',GH+'moodcloset-ai']]},
+ {cat:'sw',t:'Smart Wearable Seizure Monitoring',y:'2026',
+  d:'Requirements, architecture, UML and mobile UI for an AI wearable that detects seizures and sends real-time alerts.',
+  aw:'Best Project, 23rd Learning and Technology International Conference',img:'assets/wearable.webp',
+  tags:['System design','UML','Mobile UI'],links:[['Design documents',GH+'smart-wearable-seizure-monitoring']]},
+ {cat:'dl',t:'Deep Learning Labs',y:'2026',
+  d:'Seven labs, from neural networks built in NumPy to CNNs, YOLO object detection and U-Net segmentation.',
+  metric:['7 labs','NumPy networks to U-Net'],tags:['NumPy','Keras','CNN','YOLO','U-Net'],links:[['Code',GH+'Deep-Learning-Labs']]}
+];
+const cats={all:'All',dl:'Deep learning',ml:'ML & data',cv:'Computer vision',sw:'Software'};
+const also=[
+ ['Java ATM System','java-atm-system','OOP banking ATM with a Swing GUI'],
+ ['On the Go','on-the-go-web-app','Full-stack review site in PHP and MySQL'],
+ ['Hotel Reservation Database','hotel-reservation-database','ER model and MySQL schema'],
+ ['Multi-Site Network','multi-site-organization-network','LAN and WAN design in Packet Tracer'],
+ ['JAS Hospital Management','jas-hospital-management','C++ data structures, team project'],
+ ['CS Coursework','cs-coursework','Algorithms, research papers and smaller builds']
+];
+const papers=[
+ ['2026','Data-Driven Analysis of EEG Signals for Epileptic Seizure Detection','With D. Al Mounayer and Dr. P. Elkafrawy'],
+ ['2026','Early Prediction of Preeclampsia Using Multi-Source Maternal Health Data','Conference poster, Learning and Technology International Conference'],
+ ['2026','The Carbon Footprint of AI: Mitigating the Environmental Impact of Data Centers','Systematic review of 15 sources']
+];
+const awards=[
+ ['2026','StartSmart Innovation Competition','First-stage winner and finalist with BADIRA'],
+ ['2026','Best Project, 23rd Learning and Technology International Conference','Smart Wearable Seizure Monitoring System'],
+ ['2026',"Dean's List, Effat University",'3.7 GPA for two consecutive semesters'],
+ ['2025','Best Social Impact Project','Effat University and Sheikh Khaled Juffali Foundation']
+];
+const CV='https://coursera.org/verify/';
+const certs=[
+ ['ai','Neural Networks and Deep Learning','DeepLearning.AI','Oct 2026',CV+'4LTN56AX32RZ'],
+ ['ai','Probability & Statistics for Machine Learning & Data Science','DeepLearning.AI','Apr 2026',CV+'J7LZJLS7MBVI'],
+ ['ai','Introduction to Artificial Intelligence','IBM','Oct 2025',CV+'Y9YCHL36LC5X'],
+ ['ai','Artificial Intelligence Concepts and Advanced Applications','SDAIA','Aug 2025',''],
+ ['ai','Fundamentals of Artificial Intelligence','SDAIA','Aug 2025',''],
+ ['data','Python for Data Science, AI & Development','IBM','Oct 2025',CV+'LJG8KX5RRNHZ'],
+ ['data','Data Analysis','Misk Foundation','Aug 2025',''],
+ ['data','Python Data Structures','University of Michigan','Oct 2023',CV+'EZES6X72ZNVD'],
+ ['data','Programming for Everybody (Getting Started with Python)','University of Michigan','Oct 2023',CV+'8SBZUA3FMXTV'],
+ ['ops','Introduction to Containers with Docker, Kubernetes & OpenShift','IBM','Apr 2026',CV+'NMXRPODI91GP'],
+ ['ops','Introduction to DevOps','IBM','Apr 2026',CV+'9CHD0K12WBXL'],
+ ['ops','Introduction to Cybersecurity','Cisco Networking Academy','Aug 2025',''],
+ ['ops','HTML Essentials','Cisco Networking Academy','Aug 2025',''],
+ ['ops','CSS Essentials','Cisco Networking Academy','Jul 2025','']
+];
+const ccats={all:'All',ai:'AI & deep learning',data:'Data & Python',ops:'Cloud, web & security'};
+const experience=[
+ ['Nov 2026 to present','Member, Wadi Jeddah Student Club','Wadi Jeddah innovation hub, Jeddah'],
+ ['2026','Volunteer, Watheq Team (Al-Birr Society)',"Helped organise Effat University's 42nd graduation ceremony"]
+];
+const groups=[
+ {n:'Deep learning',c:'#7fe3f0',d:'Neural networks that see, read and forecast',s:['PyTorch','TensorFlow','Keras','CNNs','LSTMs','Transfer learning','Distillation','Uncertainty']},
+ {n:'Machine learning',c:'#c9b1c8',d:'Classical models, evaluated honestly',s:['scikit-learn','XGBoost','SMOTE','Calibration','Ensembles','Robustness']},
+ {n:'Data & vision',c:'#e7a3c4',d:'From raw signals and images to features',s:['Python','Pandas','NumPy','OpenCV','NLP','SQL','Matplotlib']},
+ {n:'Engineering',c:'#a99cf0',d:'Shipping it: apps, tools and deployment',s:['Git','Linux','Docker','Kubernetes','React','TypeScript','Java','C++']}
+];
+
+/* hero sphere: a slowly turning globe of connected points around the portrait */
+const cv=$('net'),cx=cv.getContext('2d');let W=0,H=0,P=[],pairs=[],raf=0,vis=true,rot=0,mx=0,my=0;
+const build=()=>{
+ W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+ const n=W<560?110:170,g=Math.PI*(3-Math.sqrt(5));P=[];
+ for(let i=0;i<n;i++){const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),t=g*i;P.push([Math.cos(t)*r,y,Math.sin(t)*r,Math.random()<.12])}
+ pairs=[];const lim=W<560?.36:.3;
+ for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const d=Math.hypot(P[i][0]-P[j][0],P[i][1]-P[j][1],P[i][2]-P[j][2]);if(d<lim)pairs.push([i,j])}
+};
+const frame=()=>{
+ cx.clearRect(0,0,W,H);
+ const R=Math.min(W,H)*.43,cxm=W/2,cym=H/2,ay=rot+mx*.4,ax=-.35+my*.25,sy=Math.sin(ay),cy=Math.cos(ay),sx=Math.sin(ax),cxa=Math.cos(ax);
+ const Q=P.map(([x,y,z,h])=>{const x1=x*cy+z*sy,z1=-x*sy+z*cy,y1=y*cxa-z1*sx,z2=y*sx+z1*cxa,s=1/(1.9-z2*.5);return[cxm+x1*R*s*2.05,cym+y1*R*s*2.05,z2,h]});
+ const halo=cx.createRadialGradient(cxm,cym,R*.2,cxm,cym,R*1.25);halo.addColorStop(.15,'rgba(140,107,144,.28)');halo.addColorStop(1,'rgba(11,8,18,0)');cx.fillStyle=halo;cx.fillRect(0,0,W,H);
+ cx.lineWidth=1;
+ for(const[i,j]of pairs){const a=Q[i],b=Q[j],z=(a[2]+b[2])/2,al=.05+.3*Math.max(0,(z+1)/2)**1.6;
+  cx.strokeStyle=z>.2?`rgba(127,227,240,${al})`:`rgba(201,177,200,${al*.8})`;cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()}
+ for(const q of Q){const f=(q[2]+1)/2,r=.8+f*2.2;cx.fillStyle=q[3]?`rgba(127,227,240,${.3+.7*f})`:`rgba(230,215,232,${.2+.7*f})`;cx.beginPath();cx.arc(q[0],q[1],q[3]?r*1.5:r,0,7);cx.fill();
+  if(q[3]&&f>.55){cx.fillStyle=`rgba(127,227,240,${.12*f})`;cx.beginPath();cx.arc(q[0],q[1],r*5,0,7);cx.fill()}}
+ if(!reduce){rot+=.0025;if(vis)raf=requestAnimationFrame(frame)}
+};
+const netRO=new ResizeObserver(()=>{cancelAnimationFrame(raf);build();raf=requestAnimationFrame(frame)});netRO.observe(cv);
+const netIO=new IntersectionObserver(es=>{for(const e of es){vis=e.isIntersecting;cancelAnimationFrame(raf);if(vis)raf=requestAnimationFrame(frame)}});netIO.observe(cv);
+document.querySelector('.hero').addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const nav=$('nav');const onScroll=()=>nav.classList.toggle('on',scrollY>30);addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* skills map */
+const map=$('map'),ms=$('msvg');let focus=null;
+const drawMap=()=>{
+ const w=ms.clientWidth,h=ms.clientHeight;if(!w||!h)return;
+ const narrow=w<560,cs=narrow?[[.3,.25],[.72,.3],[.3,.74],[.72,.76]]:[[.24,.3],[.68,.26],[.34,.76],[.78,.72]];
+ const R=Math.min(w*.17,h*.27,narrow?84:135);let E='',N='';const hub=[];
+ groups.forEach((g,gi)=>{const X=cs[gi][0]*w,Y=cs[gi][1]*h;hub.push([X,Y]);const on=focus===null||focus===gi;
+  g.s.forEach((sk,i)=>{const an=i/g.s.length*6.283+gi*.7;const rr=R*(.78+.22*(i%3)/2);const x=X+Math.cos(an)*rr,y=Y+Math.sin(an)*rr*.85;const hot=on?' hot':'';
+   E+=`<line class="e${hot}" x1="${X.toFixed(1)}" y1="${Y.toFixed(1)}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${g.c}" stroke-opacity=".35"/>`;
+   N+=`<g class="n${hot}" data-g="${gi}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="14" fill="transparent"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="10" fill="${g.c}" opacity=".15"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="${g.c}"/>${narrow&&!on?'':`<text x="${x.toFixed(1)}" y="${(y+(y<Y?-13:21)).toFixed(1)}" text-anchor="middle">${esc(sk)}</text>`}</g>`;});
+  N+=`<g class="n${on?' hot':''}" data-g="${gi}"><circle cx="${X}" cy="${Y}" r="24" fill="${g.c}" opacity=".16"/><circle cx="${X}" cy="${Y}" r="9" fill="${g.c}"/></g>`;});
+ const hubs=[[0,1],[0,2],[1,3],[2,3],[0,3]].map(([a,b])=>`<line class="e${focus===null?' hot':''}" x1="${hub[a][0]}" y1="${hub[a][1]}" x2="${hub[b][0]}" y2="${hub[b][1]}" stroke="#ffffff" stroke-opacity=".12" stroke-dasharray="3 6"/>`).join('');
+ ms.innerHTML=hubs+E+N;map.classList.toggle('focus',focus!==null);
+};
+const setFocus=f=>{if(f===focus)return;focus=f;drawMap();document.querySelectorAll('.lg').forEach((b,i)=>b.classList.toggle('on',f===i))};
+ms.addEventListener('pointerover',e=>{const n=e.target.closest('.n');if(n)setFocus(+n.dataset.g)});
+ms.addEventListener('pointerleave',()=>setFocus(null));
+$('legend').innerHTML=groups.map((g,i)=>`<button class="lg" type="button" data-i="${i}" aria-label="Highlight ${esc(g.n)}: ${esc(g.s.join(', '))}"><i style="background:${g.c};box-shadow:0 0 10px ${g.c}"></i><div><b>${esc(g.n)}</b><span>${esc(g.d)}</span></div></button>`).join('');
+$('legend').addEventListener('click',e=>{const b=e.target.closest('.lg');if(b)setFocus(focus===+b.dataset.i?null:+b.dataset.i)});
+$('legend').addEventListener('focusin',e=>{const b=e.target.closest('.lg');if(b)setFocus(+b.dataset.i)});
+const mapRO=new ResizeObserver(drawMap);mapRO.observe(ms);
+
+/* projects */
+let cat='all';
+const card=p=>`<article class="pc${p.wide?' wide':''}"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="Screens from ${esc(p.t)}" loading="lazy">`:`<canvas data-seed="${p.t.length}"></canvas><div class="m"><b>${esc(p.metric[0])}</b><span>${esc(p.metric[1])}</span></div>`}</div>
+<div class="pb"><span class="cat">${esc(cats[p.cat])} · ${esc(p.y)}</span><h3>${esc(p.t)}</h3>${p.aw?`<p class="aw"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>${esc(p.aw)}</p>`:''}<p>${esc(p.d)}</p>
+<ul class="tags">${p.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><div class="pl">${p.links.map(l=>`<a href="${esc(l[1])}">${esc(l[0])} →</a>`).join('')}</div></div></article>`;
+const drawMini=()=>document.querySelectorAll('.ph canvas').forEach(c=>{const w=c.clientWidth,h=c.clientHeight;if(!w)return;c.width=w*dpr;c.height=h*dpr;const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);
+ let s=+c.dataset.seed*97+3;const r=()=>(s=s*16807%2147483647)/2147483647;const pts=[...Array(18)].map(()=>[w*.4+r()*w*.57,h*.08+r()*h*.84]);
+ x.strokeStyle='rgba(127,227,240,.28)';x.lineWidth=1;pts.forEach((a,i)=>pts.slice(i+1).forEach(b=>{if(Math.hypot(a[0]-b[0],a[1]-b[1])<Math.max(70,w*.2)){x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}}));
+ pts.forEach(a=>{x.fillStyle='rgba(201,177,200,.95)';x.beginPath();x.arc(a[0],a[1],2.3,0,7);x.fill()})});
+const renderP=()=>{const q=$('q').value.trim().toLowerCase();
+ const list=projects.filter(p=>(cat==='all'||p.cat===cat)&&(!q||(p.t+' '+p.d+' '+p.tags.join(' ')).toLowerCase().includes(q)));
+ const filtered=cat!=='all'||q;
+ $('pgrid').innerHTML=list.length?list.map(p=>card(filtered?{...p,wide:0}:p)).join(''):`<div class="empty">No projects match “${esc(q)}”. Try another tool or clear the search.</div>`;drawMini()};
+$('filters').innerHTML=Object.entries(cats).map(([k,v])=>`<button class="f" type="button" data-c="${k}" aria-pressed="${k==='all'}">${v}<small>${k==='all'?projects.length:projects.filter(p=>p.cat===k).length}</small></button>`).join('');
+$('filters').addEventListener('click',e=>{const b=e.target.closest('.f');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.f').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderP()});
+$('q').addEventListener('input',renderP);
+renderP();const miniRO=new ResizeObserver(drawMini);miniRO.observe($('pgrid'));
+$('also').innerHTML=also.map(a=>`<a href="${GH+esc(a[1])}"><b>${esc(a[0])}</b><span>${esc(a[2])}</span></a>`).join('');
+const tl=a=>a.map(x=>`<li><em>${esc(x[0])}</em><b>${esc(x[1])}</b><span>${esc(x[2])}</span></li>`).join('');
+$('papers').innerHTML=tl(papers);$('awards').innerHTML=tl(awards);
+let ccat='all';
+const renderC=()=>{$('cg').innerHTML=certs.filter(c=>ccat==='all'||c[0]===ccat).map(c=>`<div><em>${esc(ccats[c[0]])}</em><b>${esc(c[1])}</b><span>${esc(c[2])}, ${esc(c[3])}</span>${c[4]?`<a href="${esc(c[4])}">Verify certificate →</a>`:''}</div>`).join('')};
+$('cfilters').innerHTML=Object.entries(ccats).map(([k,v])=>`<button class="f" type="button" data-c="${k}" aria-pressed="${k==='all'}">${esc(v)}<small>${k==='all'?certs.length:certs.filter(c=>c[0]===k).length}</small></button>`).join('');
+$('cfilters').addEventListener('click',e=>{const b=e.target.closest('.f');if(!b)return;ccat=b.dataset.c;$('cfilters').querySelectorAll('.f').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderC()});
+renderC();
+$('exp').innerHTML=experience.map(x=>`<li><em>${esc(x[0])}</em><b>${esc(x[1])}</b><span>${esc(x[2])}</span></li>`).join('');
+
+/* chatbot: answers only from this knowledge base and runs fully in the browser (no API key, nothing sent anywhere) */
+const A=(t,u)=>`<a href="${u}">${t}</a>`;
+const KB=[
+ {k:'hi hello hey salam marhaba greetings',a:"Hi! I'm Judy's portfolio assistant. Ask me about her projects, skills, research, awards or how to contact her."},
+ {k:'who judy about yourself introduce summary background',a:"Judy Al Imam is a final-year Computer Science student concentrating in AI at Effat University in Jeddah. She builds machine learning systems end to end, across deep learning, computer vision, NLP and data science, with a focus on models that stay reliable when real-world data is imbalanced, noisy or shifting."},
+ {k:'education university degree study student gpa grade graduate graduation effat college major',a:"She's studying for a B.Sc. in Computer Science with a concentration in Artificial Intelligence at Effat University, expected 2027. Her GPA is 3.5/4.0, and she made the Dean's List with a 3.7 GPA for two consecutive semesters."},
+ {k:'course coursework classes subjects',a:"Relevant coursework: Machine Learning, Deep Learning, Natural Language Processing, Artificial Intelligence, Data Science, Software Engineering, Operating Systems, Database Systems, Computer Networks and Algorithms."},
+ {k:'projects project work built portfolio',a:"Her featured projects, strongest first:\n• Preeclampsia risk prediction (0.951 AUC)\n• EEG seizure detection (97.8% accuracy)\n• LABEEB, adaptive tiny deep learning\n• BADIRA, trustworthy AI capstone\n• MoodCloset, computer vision recommender\n• Smart Wearable Seizure Monitoring (Best Project award)\nAsk about any of them for details."},
+ {k:'best strongest proud favorite favourite impressive top',a:"Her strongest measured result is the preeclampsia model: a Random Forest reached 0.951 AUC and 84.7% accuracy, and held up in stress tests under imbalance, noise and drift. For deep learning depth, look at LABEEB."},
+ {k:'preeclampsia pregnancy maternal auc forest smote',a:"Early Preeclampsia Risk Prediction: she benchmarked 8 classifiers on 3 maternal-health datasets and stress-tested them under class imbalance, label noise and feature drift. Random Forest reached 0.951 AUC and 84.7% accuracy. It was presented as a poster at the 23rd Learning and Technology International Conference. "+A('Code on GitHub',GH+'preeclampsia-risk-prediction')},
+ {k:'eeg seizure epilepsy epileptic signal brain svm',a:"EEG-Based Epileptic Seizure Detection: analysis of 178-feature EEG signals with feature engineering and class balancing. An SVM reached 97.8% accuracy and 98% seizure recall, written up as an IEEE-style paper with D. Al Mounayer and Dr. P. Elkafrawy. "+A('Code and paper',GH+'eeg-seizure-detection')},
+ {k:'labeeb water desalination lstm distillation edge tiny uncertainty dropout forecasting forecast',a:"LABEEB forecasts fresh-water output of a reverse-osmosis desalination plant on edge hardware. A small distilled LSTM makes routine predictions and hands off to a larger LSTM only when Monte Carlo Dropout uncertainty is high. She profiles MACs and CPU latency to keep inference cheap. It's in progress. "+A('Code',GH+'LABEEB')},
+ {k:'badira capstone senior reliability startsmart calibration bilingual arabic',a:"BADIRA is her senior capstone project: a self-adaptive ML framework that profiles each dataset on six dimensions (like imbalance, missingness and shift) to choose models, preprocessing and calibration. It reports Risk × Reliability × Time in a bilingual Arabic and English prototype, and was a first-stage winner and finalist at the StartSmart Innovation Competition. "+A('Try the prototype','https://badira-ai.netlify.app')},
+ {k:'moodcloset fashion clothing outfit mobilenet vision image computer cv',a:"MoodCloset is a multi-stage computer vision recommender. She fine-tuned MobileNetV2 to classify clothing (about 87% accuracy over 10 classes), then combined K-Means colour extraction, skin-undertone detection and mood to suggest outfits. "+A('Code, paper and demo',GH+'moodcloset-ai')},
+ {k:'wearable smartwatch software engineering uml design alerts monitoring',a:"The Smart Wearable Seizure Monitoring System is a full software engineering design: requirements, architecture, UML and mobile UI for an AI wearable that detects seizures and sends real-time alerts. It won Best Project at the 23rd Learning and Technology International Conference. "+A('Design documents',GH+'smart-wearable-seizure-monitoring')},
+ {k:'nlp language text transformer llm',a:"NLP is part of her coursework and toolkit, and an NLP project is coming to this portfolio soon. Her current deep learning work includes LSTMs, CNNs, transfer learning and distillation."},
+ {k:'deep neural network networks pytorch tensorflow keras cnn yolo unet',a:"Deep learning: she works in PyTorch, TensorFlow and Keras with CNNs, LSTMs, transfer learning, knowledge distillation and uncertainty estimation. See LABEEB, MoodCloset and her Deep Learning Labs (NumPy networks to YOLO and U-Net). "+A('Deep Learning Labs',GH+'Deep-Learning-Labs')},
+ {k:'skills skill stack tools technologies languages programming python java tech',a:"Skills:\n• Languages: Python, Java, C++, SQL, JavaScript, TypeScript\n• ML & AI: PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, OpenCV\n• Methods: CNNs, LSTMs, transfer learning, NLP, distillation, uncertainty estimation\n• Data & tools: Pandas, NumPy, MySQL, Git, Linux, Docker, Kubernetes\n• Web: React, PHP, HTML/CSS"},
+ {k:'research paper papers publication publications published conference poster',a:"Research:\n• Data-Driven Analysis of EEG Signals for Epileptic Seizure Detection (2026)\n• Early Prediction of Preeclampsia Using Multi-Source Maternal Health Data, conference poster (2026)\n• The Carbon Footprint of AI, a systematic review (2026)"},
+ {k:'awards award achievements honors honours won win prize recognition competition',a:"Recognition:\n• StartSmart Innovation Competition: first-stage winner and finalist (2026)\n• Best Project, 23rd Learning and Technology International Conference (2026)\n• Dean's List, 3.7 GPA for two semesters (2026)\n• Best Social Impact Project, Effat University × Sheikh Khaled Juffali Foundation (2025)"},
+ {k:'certificate certificates certification certifications courses coursera ibm deeplearning sdaia cisco docker devops',a:"She holds 14 technical certificates, including:\n• AI: Neural Networks and Deep Learning and Probability & Statistics for ML (DeepLearning.AI), Introduction to AI (IBM), two SDAIA AI courses\n• Data: Python for Data Science, AI & Development (IBM), Python Data Structures and Programming for Everybody (University of Michigan), Data Analysis (Misk)\n• Cloud, web & security: Docker, Kubernetes & OpenShift and DevOps (IBM), Introduction to Cybersecurity, HTML and CSS Essentials (Cisco)\nThe full list is in the Certifications section."},
+ {k:'experience wadi club member membership involvement extracurricular activities hub',a:"She's a member of the Wadi Jeddah Student Club at the Wadi Jeddah innovation hub (since November 2026), and she volunteered with the Watheq Team (Al-Birr Society) to help organise Effat University's 42nd graduation ceremony."},
+ {k:'volunteer volunteering community',a:"She volunteered with the Watheq Team (Al-Birr Society), helping organise Effat University's 42nd graduation ceremony in 2026."},
+ {k:'hire hiring internship internships job jobs role roles available availability open opportunity opportunities recruit',a:"Yes, she's open to AI and machine learning internships and graduate roles. The quickest way to reach her is "+A('email','mailto:judy.f.alimam@gmail.com')+" or "+A('LinkedIn','https://www.linkedin.com/in/judyalimam')+"."},
+ {k:'contact email reach linkedin message touch connect',a:"Email: "+A('judy.f.alimam@gmail.com','mailto:judy.f.alimam@gmail.com')+"\nLinkedIn: "+A('linkedin.com/in/judyalimam','https://www.linkedin.com/in/judyalimam')+"\nGitHub: "+A('github.com/JudyAlimam','https://github.com/JudyAlimam')},
+ {k:'cv resume download pdf',a:"You can "+A('download her CV here','Judy_Al_Imam_CV.pdf')+"."},
+ {k:'github code repo repos repositories source',a:"All her code is on "+A('GitHub','https://github.com/JudyAlimam')+". Each project card on this page links to its repository."},
+ {k:'where location based live city country jeddah saudi',a:"She's based in Jeddah, Saudi Arabia."},
+ {k:'web website atm database network networking hotel php other more',a:"Beyond AI she has built a Java ATM system with a Swing GUI, a full-stack review website in PHP and MySQL, a hotel reservation database, a multi-site network in Cisco Packet Tracer and C++ data-structure projects, all on GitHub."},
+ {k:'thanks thank great cool awesome nice',a:"You're welcome! Anything else you'd like to know about Judy's work?"}
+];
+const STOP=new Set('a an the is are was were her she judy judys does do did what which who how about of in on for to and or with me tell you your can could please any has have i it its this that from at by be would like know some'.split(' '));
+const tok=s=>s.toLowerCase().replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).filter(w=>w&&!STOP.has(w));
+const index=KB.map(e=>({a:e.a,w:new Set(e.k.split(' '))}));
+const answer=q=>{const ws=tok(q);let best=null,bs=0;
+ for(const e of index){let s=0;for(const w of ws){if(e.w.has(w)){s+=2;continue}for(const k of e.w){if(w.length>3&&k.length>3&&(k.startsWith(w.slice(0,5))||w.startsWith(k.slice(0,5)))){s+=1;break}}}if(s>bs){bs=s;best=e}}
+ if(bs>0)return best.a;
+ if(/^\s*(who|tell)/i.test(q))return index[1].a;
+ return "I only know what's in Judy's portfolio, and I couldn't find that. Try asking about her projects, skills, research or awards, or "+A('email Judy','mailto:judy.f.alimam@gmail.com')+" directly."};
+const msgs=$('msgs'),chat=$('chat'),fab=$('fab'),ci=$('ci');
+const add=(html,who)=>{const d=document.createElement('div');d.className='mg '+who;d.innerHTML=html;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d};
+const ask=q=>{if(!q.trim())return;add(esc(q),'you');const t=add('<span class="typing"><i></i><i></i><i></i></span>','bot');
+ setTimeout(()=>{t.innerHTML=answer(q);msgs.scrollTop=msgs.scrollHeight},reduce?50:500+Math.random()*400)};
+const sug=['Who is Judy?','Best project?','Deep learning work','Skills','Certificates','Experience','Awards','Open to internships?','How do I contact her?'];
+$('sugg').innerHTML=sug.map(s=>`<button type="button">${esc(s)}</button>`).join('');
+$('sugg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(b.textContent)});
+$('cf').addEventListener('submit',e=>{e.preventDefault();ask(ci.value);ci.value=''});
+let greeted=false;
+const openChat=()=>{chat.classList.add('open');fab.setAttribute('aria-expanded','true');if(!greeted){greeted=true;add("Hi! I'm Judy's AI assistant. I can tell you about her projects, skills, research, awards and how to reach her. What would you like to know?",'bot')}setTimeout(()=>ci.focus({preventScroll:true}),50)};
+const closeChat=()=>{chat.classList.remove('open');fab.setAttribute('aria-expanded','false');fab.focus()};
+fab.addEventListener('click',openChat);$('close').addEventListener('click',closeChat);
+document.querySelectorAll('[data-open-chat]').forEach(b=>b.addEventListener('click',openChat));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&chat.classList.contains('open'))closeChat()});
+}
+</script>
+</body>
+</html>
