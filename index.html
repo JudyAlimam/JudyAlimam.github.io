@@ -340,6 +340,10 @@ const projects=[
  {cat:'ml',t:'EEG-Based Epileptic Seizure Detection',y:'2026',
   d:'Analysis of 178-feature EEG signals with feature engineering and class balancing. Written up as an IEEE-style paper.',
   metric:['97.8%','accuracy, 98% seizure recall (SVM)'],tags:['Python','scikit-learn','SVM','Signals'],links:[['Code and paper',GH+'eeg-seizure-detection']]},
+ {cat:'nlp',t:'BADIRA Voice: Clinical NLP Extraction',y:'2026',wide:1,
+  d:'Turns spoken or written clinical notes into a structured profile of preeclampsia risk factors. Detects negation, uncertainty, family history and timing, and lists every field that was never stated. Compares a NegEx-style rule system with weakly supervised classifiers across 8 feature setups on MTSamples.',
+  aw:'95.3% field-status accuracy against human labels, 0.988 missing-information recall',img:'assets/voice.webp',pos:'center 12%',
+  tags:['NLP','Information extraction','Negation detection','scikit-learn','Web Speech API'],links:[['Live prototype','https://badiravoice.netlify.app'],['Code and paper',GH+'badira-voice']]},
  {cat:'dl',t:'LABEEB: Adaptive Tiny Deep Learning',y:'2026, in progress',
   d:'Forecasts water output of a desalination plant on edge hardware. A small distilled LSTM hands off to a larger one only when MC Dropout uncertainty is high.',
   metric:['2-tier','LSTM with uncertainty routing'],tags:['PyTorch','LSTM','Distillation','MC Dropout','Edge AI'],links:[['Code',GH+'LABEEB']]},
@@ -358,7 +362,7 @@ const projects=[
   d:'Seven labs, from neural networks built in NumPy to CNNs, YOLO object detection and U-Net segmentation.',
   metric:['7 labs','NumPy networks to U-Net'],tags:['NumPy','Keras','CNN','YOLO','U-Net'],links:[['Code',GH+'Deep-Learning-Labs']]}
 ];
-const cats={all:'All',dl:'Deep learning',ml:'ML & data',cv:'Computer vision',sw:'Software'};
+const cats={all:'All',dl:'Deep learning',ml:'ML & data',nlp:'NLP',cv:'Computer vision',sw:'Software'};
 const also=[
  ['Java ATM System','java-atm-system','OOP banking ATM with a Swing GUI'],
  ['On the Go','on-the-go-web-app','Full-stack review site in PHP and MySQL'],
@@ -370,6 +374,7 @@ const also=[
 const papers=[
  ['2026','Data-Driven Analysis of EEG Signals for Epileptic Seizure Detection','With D. Al Mounayer and Dr. P. Elkafrawy'],
  ['2026','Early Prediction of Preeclampsia Using Multi-Source Maternal Health Data','Conference poster, Learning and Technology International Conference'],
+ ['2026','BADIRA Voice: Extracting Preeclampsia Risk Factors from General Clinical Notes','With D. Al Mounayer, NLP paper and live prototype'],
  ['2026','The Carbon Footprint of AI: Mitigating the Environmental Impact of Data Centers','Systematic review of 15 sources']
 ];
 const awards=[
@@ -457,7 +462,7 @@ const mapRO=new ResizeObserver(drawMap);mapRO.observe(ms);
 
 /* projects */
 let cat='all';
-const card=p=>`<article class="pc${p.wide?' wide':''}"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="Screens from ${esc(p.t)}" loading="lazy">`:`<canvas data-seed="${p.t.length}"></canvas><div class="m"><b>${esc(p.metric[0])}</b><span>${esc(p.metric[1])}</span></div>`}</div>
+const card=p=>`<article class="pc${p.wide?' wide':''}"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="Screens from ${esc(p.t)}" loading="lazy"${p.pos?` style="object-position:${p.pos}"`:''}>`:`<canvas data-seed="${p.t.length}"></canvas><div class="m"><b>${esc(p.metric[0])}</b><span>${esc(p.metric[1])}</span></div>`}</div>
 <div class="pb"><span class="cat">${esc(cats[p.cat])} · ${esc(p.y)}</span><h3>${esc(p.t)}</h3>${p.aw?`<p class="aw"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></svg>${esc(p.aw)}</p>`:''}<p>${esc(p.d)}</p>
 <ul class="tags">${p.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><div class="pl">${p.links.map(l=>`<a href="${esc(l[1])}">${esc(l[0])} →</a>`).join('')}</div></div></article>`;
 const drawMini=()=>document.querySelectorAll('.ph canvas').forEach(c=>{const w=c.clientWidth,h=c.clientHeight;if(!w)return;c.width=w*dpr;c.height=h*dpr;const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);
@@ -489,7 +494,7 @@ const KB=[
  {k:'who judy about yourself introduce summary background',a:"Judy Al Imam is a final-year Computer Science student concentrating in AI at Effat University in Jeddah. She builds machine learning systems end to end, across deep learning, computer vision, NLP and data science, with a focus on models that stay reliable when real-world data is imbalanced, noisy or shifting."},
  {k:'education university degree study student gpa grade graduate graduation effat college major',a:"She's studying for a B.Sc. in Computer Science with a concentration in Artificial Intelligence at Effat University, expected 2027. Her GPA is 3.5/4.0, and she made the Dean's List with a 3.7 GPA for two consecutive semesters."},
  {k:'course coursework classes subjects',a:"Relevant coursework: Machine Learning, Deep Learning, Natural Language Processing, Artificial Intelligence, Data Science, Software Engineering, Operating Systems, Database Systems, Computer Networks and Algorithms."},
- {k:'projects project work built portfolio',a:"Her featured projects, strongest first:\n• Preeclampsia risk prediction (0.951 AUC)\n• EEG seizure detection (97.8% accuracy)\n• LABEEB, adaptive tiny deep learning\n• BADIRA, trustworthy AI capstone\n• MoodCloset, computer vision recommender\n• Smart Wearable Seizure Monitoring (Best Project award)\nAsk about any of them for details."},
+ {k:'projects project work built portfolio',a:"Her featured projects, strongest first:\n• Preeclampsia risk prediction (0.951 AUC)\n• EEG seizure detection (97.8% accuracy)\n• BADIRA Voice, clinical NLP extraction (95.3% field accuracy)\n• LABEEB, adaptive tiny deep learning\n• BADIRA, trustworthy AI capstone\n• MoodCloset, computer vision recommender\n• Smart Wearable Seizure Monitoring (Best Project award)\nAsk about any of them for details."},
  {k:'best strongest proud favorite favourite impressive top',a:"Her strongest measured result is the preeclampsia model: a Random Forest reached 0.951 AUC and 84.7% accuracy, and held up in stress tests under imbalance, noise and drift. For deep learning depth, look at LABEEB."},
  {k:'preeclampsia pregnancy maternal auc forest smote',a:"Early Preeclampsia Risk Prediction: she benchmarked 8 classifiers on 3 maternal-health datasets and stress-tested them under class imbalance, label noise and feature drift. Random Forest reached 0.951 AUC and 84.7% accuracy. It was presented as a poster at the 23rd Learning and Technology International Conference. "+A('Code on GitHub',GH+'preeclampsia-risk-prediction')},
  {k:'eeg seizure epilepsy epileptic signal brain svm',a:"EEG-Based Epileptic Seizure Detection: analysis of 178-feature EEG signals with feature engineering and class balancing. An SVM reached 97.8% accuracy and 98% seizure recall, written up as an IEEE-style paper with D. Al Mounayer and Dr. P. Elkafrawy. "+A('Code and paper',GH+'eeg-seizure-detection')},
@@ -497,7 +502,7 @@ const KB=[
  {k:'badira capstone senior reliability startsmart calibration bilingual arabic',a:"BADIRA is her senior capstone project: a self-adaptive ML framework that profiles each dataset on six dimensions (like imbalance, missingness and shift) to choose models, preprocessing and calibration. It reports Risk × Reliability × Time in a bilingual Arabic and English prototype, and was a first-stage winner and finalist at the StartSmart Innovation Competition. "+A('Try the prototype','https://badira-ai.netlify.app')},
  {k:'moodcloset fashion clothing outfit mobilenet vision image computer cv',a:"MoodCloset is a multi-stage computer vision recommender. She fine-tuned MobileNetV2 to classify clothing (about 87% accuracy over 10 classes), then combined K-Means colour extraction, skin-undertone detection and mood to suggest outfits. "+A('Code, paper and demo',GH+'moodcloset-ai')},
  {k:'wearable smartwatch software engineering uml design alerts monitoring',a:"The Smart Wearable Seizure Monitoring System is a full software engineering design: requirements, architecture, UML and mobile UI for an AI wearable that detects seizures and sends real-time alerts. It won Best Project at the 23rd Learning and Technology International Conference. "+A('Design documents',GH+'smart-wearable-seizure-monitoring')},
- {k:'nlp language text transformer llm',a:"NLP is part of her coursework and toolkit, and an NLP project is coming to this portfolio soon. Her current deep learning work includes LSTMs, CNNs, transfer learning and distillation."},
+ {k:'nlp language text transformer llm voice clinical notes extraction negation speech mtsamples',a:"BADIRA Voice is her NLP project: it turns spoken or written clinical notes into a structured profile of preeclampsia risk factors, handling negation, uncertainty, family history and timing, and it lists every field that was never stated. A NegEx-style rule system reached 95.3% field-status accuracy against human labels and 0.988 recall on missing information, and she compared it with weakly supervised classifiers across 8 feature setups (TF-IDF, Word2Vec, GloVe and more). "+A('Try the prototype','https://badiravoice.netlify.app')+" · "+A('Code and paper',GH+'badira-voice')},
  {k:'deep neural network networks pytorch tensorflow keras cnn yolo unet',a:"Deep learning: she works in PyTorch, TensorFlow and Keras with CNNs, LSTMs, transfer learning, knowledge distillation and uncertainty estimation. See LABEEB, MoodCloset and her Deep Learning Labs (NumPy networks to YOLO and U-Net). "+A('Deep Learning Labs',GH+'Deep-Learning-Labs')},
  {k:'skills skill stack tools technologies languages programming python java tech',a:"Skills:\n• Languages: Python, Java, C++, SQL, JavaScript, TypeScript\n• ML & AI: PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, OpenCV\n• Methods: CNNs, LSTMs, transfer learning, NLP, distillation, uncertainty estimation\n• Data & tools: Pandas, NumPy, MySQL, Git, Linux, Docker, Kubernetes\n• Web: React, PHP, HTML/CSS"},
  {k:'research paper papers publication publications published conference poster',a:"Research:\n• Data-Driven Analysis of EEG Signals for Epileptic Seizure Detection (2026)\n• Early Prediction of Preeclampsia Using Multi-Source Maternal Health Data, conference poster (2026)\n• The Carbon Footprint of AI, a systematic review (2026)"},
@@ -525,7 +530,7 @@ const msgs=$('msgs'),chat=$('chat'),fab=$('fab'),ci=$('ci');
 const add=(html,who)=>{const d=document.createElement('div');d.className='mg '+who;d.innerHTML=html;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d};
 const ask=q=>{if(!q.trim())return;add(esc(q),'you');const t=add('<span class="typing"><i></i><i></i><i></i></span>','bot');
  setTimeout(()=>{t.innerHTML=answer(q);msgs.scrollTop=msgs.scrollHeight},reduce?50:500+Math.random()*400)};
-const sug=['Who is Judy?','Best project?','Deep learning work','Skills','Certificates','Experience','Awards','Open to internships?','How do I contact her?'];
+const sug=['Who is Judy?','Best project?','NLP project','Deep learning work','Skills','Certificates','Experience','Awards','Open to internships?','How do I contact her?'];
 $('sugg').innerHTML=sug.map(s=>`<button type="button">${esc(s)}</button>`).join('');
 $('sugg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(b.textContent)});
 $('cf').addEventListener('submit',e=>{e.preventDefault();ask(ci.value);ci.value=''});
